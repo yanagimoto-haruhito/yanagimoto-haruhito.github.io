@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>栁本 遼仁</title>
+<meta name="description" content="龍谷大学 先端理工学部の学生、栁本遼仁のホームページです。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 0h32v32H0z' fill='%23dcbc83'/%3E%3Cpath d='M3 12h26v5H3zM6 17h4v12H6zM22 17h4v12h-4z' fill='%236b3a25'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{color:inherit}
+.o{cursor:pointer;transition:transform .18s ease-out}
+.o:hover,.o:focus-visible{transform:translateY(-7px)}
+.pcm{transform:translateX(92px);transition:transform .7s cubic-bezier(.2,.8,.3,1)}
+.glow{opacity:0;transition:opacity .3s .3s}
+svg:has(.k-other:hover,.b-other:hover,.b-other:focus-visible) .pcm{transform:none}
+svg:has(.k-other:hover,.b-other:hover,.b-other:focus-visible) .glow{opacity:1}
+@media (hover:none){.pcm{transform:none}.glow{opacity:1}}
+.b .bg{transition:fill .12s}.scr{fill:#fff}
+svg:has(.k-about:hover) .b-about .bg,svg:has(.k-research:hover) .b-research .bg,svg:has(.k-works:hover) .b-works .bg,svg:has(.k-notes:hover) .b-notes .bg,svg:has(.k-books:hover) .b-books .bg,svg:has(.k-likes:hover) .b-likes .bg,svg:has(.k-other:hover) .b-other .bg,.b:hover .bg,.b:focus-visible .bg{fill:#ffd95e}
+svg:has(.k-works:hover) .b-works .ln,svg:has(.k-notes:hover) .b-notes .ln,.scr:hover .ln,.scr:focus-visible .ln{fill:#ffe27a}
+.nav:hover{text-decoration-thickness:4px}
+a:focus-visible,button:focus-visible{outline:3px solid #2f7fb8;outline-offset:4px}
+@media (max-width:760px){header{background:inherit}}
+@media (prefers-reduced-motion:reduce){.o,.pcm,.glow{transition:none}}
+</style>
+</head>
+<body>
+<div id="room" style="min-height: 100vh; box-sizing: border-box; background: #dcbc83; color: #2b1710; font-family: 'Zen Kaku Gothic New', 'Hiragino Sans', sans-serif; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden">
+<header style="position: relative; z-index: 1; padding: 30px clamp(18px, 5vw, 64px) 8px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 14px 24px">
+<div>
+<h1 style="margin: 0; font-size: clamp(46px, 7vw, 90px); line-height: 1.15; font-weight: 900">栁本 遼仁</h1>
+<p style="margin: 4px 0 0; font-size: 17px; line-height: 1.7; font-weight: 700">龍谷大学 先端理工学部<span id="word" style="margin-left: 1em"></span></p>
+</div>
+<nav aria-label="ページ" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 13px; font-size: 15px; font-weight: 900">
+<a class="nav" href="about.html" style="padding: 10px 0; text-underline-offset: 6px">自己紹介</a>
+<a class="nav" href="works.html" style="padding: 10px 0; text-underline-offset: 6px">つくったもの</a>
+<a class="nav" href="likes.html" style="padding: 10px 0; text-underline-offset: 6px">好きなこと</a>
+<button type="button" id="lamp" style="font: inherit; font-size: 16px; min-height: 44px; padding: 6px 18px; border: 2px solid currentColor; border-radius: 999px; background: transparent; color: inherit; cursor: pointer">明かりを消す</button>
+</nav>
+</header>
+<svg viewBox="0 0 1280 720" role="group" aria-label="机の上の物から各ページへ" style="display: block; width: 100%; height: auto; overflow: visible">
+<g id="light"><path d="M352 34H508L800 470H60z" fill="#ffeeb8" opacity=".55"></path></g>
+<path d="M500 -3000V0" stroke="#5b554d" stroke-width="5"></path><path d="M346 -4h166l14 28c2 8-3 14-12 14H344c-9 0-14-6-12-14z" fill="#8c8378"></path><path d="M340 34h178" id="bulb" stroke="#fffbe6" stroke-width="9" stroke-linecap="round"></path>
+<path d="M0 546h1280v240H0z" fill="#9a5a2c"></path><path d="M296 480H1097V546H296z" fill="#24130c"></path><path d="M296 546H1097L1226 750H164z" fill="#7a4420"></path><path d="M296 546H1097L1149 628H243z" fill="#5f3318"></path><path d="M164 480H296V546L164 750z" fill="#3a1d15"></path><path d="M1226 480H1097V546L1226 750z" fill="#32180f"></path><path d="M164 494H1226V512H164z" fill="#120805" opacity=".75"></path><path d="M130 490h34v260h-34zM1226 490h34v260h-34z" fill="#4c2618"></path>
+<circle cx="615" cy="50" r="38" fill="#5a3020"></circle><circle cx="615" cy="50" r="32" fill="#fff6dc"></circle><g stroke="#2b1710" stroke-width="2.500"><path d="M615 21V29" transform="rotate(0 615 50)"></path><path d="M615 22V26" transform="rotate(30 615 50)"></path><path d="M615 22V26" transform="rotate(60 615 50)"></path><path d="M615 21V29" transform="rotate(90 615 50)"></path><path d="M615 22V26" transform="rotate(120 615 50)"></path><path d="M615 22V26" transform="rotate(150 615 50)"></path><path d="M615 21V29" transform="rotate(180 615 50)"></path><path d="M615 22V26" transform="rotate(210 615 50)"></path><path d="M615 22V26" transform="rotate(240 615 50)"></path><path d="M615 21V29" transform="rotate(270 615 50)"></path><path d="M615 22V26" transform="rotate(300 615 50)"></path><path d="M615 22V26" transform="rotate(330 615 50)"></path></g><path d="M615 53V34" stroke="#2b1710" stroke-width="5" stroke-linecap="round" id="hour"></path><path d="M615 54V26" stroke="#2b1710" stroke-width="3" stroke-linecap="round" id="minute"></path><circle cx="615" cy="50" r="3.500" fill="#d6453c"></circle>
+<path d="M28 6H308V188H28z" fill="#5a3020"></path><path d="M28 6H308V11H28z" fill="#8f553a"></path><path d="M37 15H299V179H37z" fill="#c68f52"></path><path d="M37 15H299V21H37z" fill="#a5733c"></path><path d="M52 36h4M96 30h3M150 34h4M214 32h3M284 40h4M176 96h3M174 150h4M46 172h4M120 175h3M240 110h4M290 108h3M66 44h3M260 176h4" stroke="#9c6a36" stroke-width="3"></path>
+<path d="M0 332h36v418H0zM198 332h32v104h-32z" fill="#3a1d15"></path><path d="M0 308h252l-14 24H0z" fill="#6d3b27"></path><path d="M0 308h252l-4 7H0z" fill="#8f553a"></path>
+<g><g transform="translate(-172 6) scale(1.2)"><path d="M182 172h20v80h-20z" fill="#c8453a"></path><path d="M202 158h24v94h-24z" fill="#2f5f8c"></path><path d="M226 180h18v72h-18z" fill="#e9b949"></path><path d="M186 184h12M207 172h14M207 180h14M230 192h10" stroke="#fff" stroke-width="3"></path></g></g>
+<circle cx="140" cy="290" r="18" fill="#2b2e35"></circle><g fill="#c9ced6"><circle cx="140" cy="280" r="4.500"></circle><circle cx="140" cy="300" r="4.500"></circle><circle cx="130" cy="290" r="4.500"></circle><circle cx="150" cy="290" r="4.500"></circle><circle cx="140" cy="290" r="2.500"></circle></g><g transform="translate(-82 56)"><path d="M264 218h44l-5 34h-34z" fill="#f7f4ec"></path><path d="M294 218h14l-5 34h-12z" fill="#dcd6c8"></path><path d="M286 218c-2-30-4-44-2-66M286 214c-10-22-20-30-32-34M288 214c8-22 18-30 32-36" stroke="#5d8f45" stroke-width="4" fill="none"></path><path d="M284 156c-16-4-16-20-10-26 12 4 16 14 10 26zM286 170c14-2 20-14 16-24-12 0-18 12-16 24zM256 182c-16 2-22-8-20-16 12-2 20 6 20 16zM318 180c14 2 22-6 20-16-12-2-20 6-20 16zM270 196c-4-14 4-22 12-22 4 10-2 20-12 22zM300 198c4-14-2-22-10-24-4 10 0 20 10 24z" fill="#7fbf52"></path></g>
+<path d="M270 336H1130L1270 472H130z" fill="#6b3a25"></path><path d="M270 336H724L560 472H130z" fill="#8a5033" opacity=".6"></path><path d="M130 472h1140v22H130z" fill="#4c2618"></path><path d="M130 472h1140v5H130z" fill="#94593c"></path>
+<path d="M806 66h18v282h-18z" fill="#2c2e34"></path><path d="M776 344h78l6 14h-90z" fill="#17181b"></path><path d="M796 330h38v16h-38z" fill="#17181b"></path><path d="M815 80H716L664 170M815 316L932 320L1000 230" fill="none" stroke="#2c2e34" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"></path><path d="M815 80H716M815 316L932 320" stroke="#4d515a" stroke-width="4" stroke-linecap="round"></path><g fill="#17181b"><circle cx="815" cy="80" r="14"></circle><circle cx="716" cy="80" r="12"></circle><circle cx="815" cy="316" r="14"></circle><circle cx="932" cy="320" r="12"></circle></g>
+<path d="M500 356h270l10 34H484z" fill="#1e1f23"></path><path d="M506 361h258M502 370h267M498 379h275" stroke="#f1ead9" stroke-width="7" stroke-dasharray="14 3"></path><path d="M742 361h22M756 379h16" stroke="#d6453c" stroke-width="7"></path>
+<path d="M812 376h196l16 76H796z" fill="#1b1c20"></path><g transform="translate(-36 0)"><path d="M928 396c12-6 28-6 34 2 8 14 8 32-2 38-10 5-26 5-34 0-10-8-8-32 2-40z" fill="#fbf8f0"></path><path d="M945 393v16" stroke="#8c8378" stroke-width="3"></path></g>
+<g><path d="M560 408l-12-14M716 408l12-14" stroke="#111216" stroke-width="7" stroke-linecap="round"></path><path d="M556 404h164v14c0 16-12 24-30 24s-28-8-34-20h-36c-6 12-16 20-34 20s-30-8-30-24z" fill="#111216"></path><path d="M566 411h48c0 14-8 23-24 23s-24-8-24-23zM662 411h48c0 15-8 23-24 23s-24-9-24-23z" fill="#4aa9c9"></path><path d="M572 415h18l-12 14zM668 415h18l-12 14z" fill="#b8e6f2"></path></g>
+<clipPath id="under"><path d="M0 494H1280V790H0z"></path></clipPath>
+<g class="k-other"><rect x="700" y="494" width="300" height="256" fill="#000" opacity="0"></rect><g clip-path="url(#under)"><g class="pcm"><path d="M796 560H912L944 713H822z" fill="#2a1308" opacity=".55"></path><path d="M828 688H930V698H828z" fill="#1b1d21"></path><g fill="#0c0d0f"><circle cx="840" cy="703" r="8"></circle><circle cx="918" cy="703" r="8"></circle></g><g fill="#8b9098"><circle cx="840" cy="703" r="3"></circle><circle cx="918" cy="703" r="3"></circle></g><path d="M834 500L809 391H882L924 500z" fill="#6b717c"></path><path d="M834 500L809 391V543L834 688z" fill="#202227"></path><path d="M834 500L828 474V500L834 526z" fill="#30333a"></path><path d="M834 500H924V688H834z" fill="#3d4149"></path><path d="M834 500H840V688H834z" fill="#5c6678"></path><path d="M866 508H916V522H866z" fill="#1a1c20"></path><path d="M871 512H886V518H871zM894 512H909V518H894z" fill="#4c8fe0"></path><circle cx="853" cy="515" r="8" fill="#1a1c20"></circle><circle cx="853" cy="515" r="5" fill="#9cecff"></circle><path d="M846 532H918V682H846z" fill="#111215"></path><path d="M852 536H913V678H852z" fill="#484d57"></path><path d="M888 536H913V678H870z" fill="#535965"></path><path d="M866 536H901L896 544H871z" fill="#2b2e34"></path><path d="M855 536V678" stroke="#ee4631" stroke-width="5"></path></g></g></g>
+<path d="M969 548L1006 634V750L969 650z" fill="#32170f"></path><path d="M964 532H1280V616H1000z" fill="#7d4730"></path><path d="M964 532L1000 616V636L964 549z" fill="#53291a"></path><path d="M1006 634h274v116h-274z" fill="#4a2417"></path><path d="M1006 634h274v12h-274z" fill="#32170f"></path><path d="M1000 616h280v20h-280z" fill="#6d3b27"></path><path d="M1000 616h280v5h-280z" fill="#8f553a"></path><g transform="translate(0 -22)"><path d="M1034 540h224v80h-224z" fill="#efe3e6"></path><path d="M1034 540h224v26h-224z" fill="#26222b"></path><path d="M1190 566h68v54h-68z" fill="#d889b8"></path><path d="M1056 588h58M1056 602h36" stroke="#26222b" stroke-width="6"></path></g>
+<g transform="translate(0 -22)"><path d="M1062 420h150l22 120h-194z" fill="#24262b"></path><path d="M1040 540h194v10h-194z" fill="#0f1013"></path><circle cx="1084" cy="438" r="9" fill="#b9bec6"></circle><circle cx="1112" cy="436" r="7" fill="#b9bec6"></circle><circle cx="1138" cy="436" r="7" fill="#b9bec6"></circle><circle cx="1164" cy="436" r="7" fill="#c8453a"></circle><circle cx="1190" cy="436" r="7" fill="#b9bec6"></circle><path d="M1080 470v52" stroke="#08090b" stroke-width="7"></path><path d="M1070 500h20v11h-20z" fill="#f4f4f4"></path><path d="M1112 472h4M1112 486h4" stroke="#d8f25a" stroke-width="7"></path><circle cx="1114" cy="502" r="5" fill="#ff5648"></circle><circle cx="1146" cy="476" r="9" fill="#f4f4f4"></circle><circle cx="1184" cy="476" r="9" fill="#f4f4f4"></circle><circle cx="1150" cy="514" r="11" fill="#f4f4f4"></circle><circle cx="1194" cy="514" r="11" fill="#f4f4f4"></circle></g>
+<a class="o k-about" tabindex="-1" href="about.html" aria-label="自己紹介"><path d="M430 720L342 750M430 720L518 750M430 720V756" stroke="#c9cdd0" stroke-width="13" stroke-linecap="round"></path><g fill="#24262b"><circle cx="342" cy="757" r="9"></circle><circle cx="430" cy="762" r="9"></circle><circle cx="518" cy="757" r="9"></circle></g><path d="M416 660h28v62h-28z" fill="#7d838a"></path><path d="M416 660h10v62h-10z" fill="#a3a9af"></path><path d="M344 624h172c24 0 38 10 38 26s-14 26-38 26H344c-24 0-38-10-38-26s14-26 38-26z" fill="#5b92c4"></path><path d="M344 620h172c22 0 36 8 36 20s-14 18-36 18H344c-22 0-36-6-36-18s14-20 36-20z" fill="#79addb"></path><path d="M404 572h52l6 60h-64z" fill="#5d636a"></path><path d="M368 418c40-6 84-6 124 0 26 4 42 18 43 44l3 88c1 30-15 44-42 47-44 5-88 5-132 0-27-3-43-17-42-47l3-88c1-26 17-40 43-44z" fill="#79addb"></path><path d="M372 428c38-5 78-5 116 0 24 3 37 15 38 38l3 82c1 26-12 38-37 40-42 4-82 4-124 0-25-2-38-14-37-40l3-82c1-23 14-35 38-38z" fill="#efede7"></path><path d="M488 428c24 3 37 15 38 38l3 82c1 26-12 38-37 40l-22 2c16-52 18-112 4-163z" fill="#d9d6cd"></path><path d="M362 566c44 7 92 7 136 0" fill="none" stroke="#c4c0b6" stroke-width="4" stroke-linecap="round"></path></a>
+<rect x="0" y="-300" width="1280" height="1100" fill="#080c22" id="dim" opacity="0" style="pointer-events: none"></rect>
+<a class="o k-works" tabindex="-1" href="works.html" aria-label="つくったもの"><rect x="420" y="98" width="370" height="218" rx="7" fill="#141519"></rect><rect x="429" y="107" width="352" height="196" fill="#b9382f"></rect><path d="M429 107h352v20H429z" fill="#26272d"></path><circle cx="441" cy="117" r="4" fill="#ff7b6b"></circle><circle cx="455" cy="117" r="4" fill="#ffd05c"></circle><path d="M429 303c40-70 90-90 150-70 60 22 120-60 202-46v116z" fill="#8f2620"></path><circle cx="605" cy="184" r="30" fill="#ffffff"></circle><path d="M596 168l27 16-27 16z" fill="#b9382f"></path></a>
+<g transform="rotate(7 1010 190)"><g><rect x="838" y="82" width="344" height="210" rx="7" fill="#141519"></rect><rect x="847" y="91" width="326" height="188" fill="#2d3a4c"></rect><path d="M847 91h70v188h-70z" fill="#1f2937"></path><path d="M860 112h42M860 130h32M860 148h38" stroke="#8fa3bd" stroke-width="6"></path><path d="M938 190h190M938 210h150M938 230h204" stroke="#8fa3bd" stroke-width="7"></path><path d="M938 250h70" stroke="#6fe08a" stroke-width="7"></path></g></g>
+<path d="M260 404L278 318L390 380" fill="none" stroke="#101114" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"></path><circle cx="278" cy="318" r="10" fill="#3a3d44"></circle><path d="M238 402h44l5 14h-54z" fill="#101114"></path>
+<a class="o k-likes" tabindex="-1" href="likes.html" aria-label="好きなこと"><path d="M352 240c0-16 84-16 84 0v74c0 14-84 14-84 0z" fill="#24262b"></path><path d="M358 250h72M358 264h72M358 278h72M358 292h72M366 240v80M380 238v84M394 238v84M408 238v84M422 240v80" stroke="#5d626c" stroke-width="2"></path><path d="M352 240c0-16 84-16 84 0" fill="none" stroke="#c9ccd2" stroke-width="4"></path><path d="M334 326c20 18 100 18 120 0M334 344c20 16 100 16 120 0M340 322l14 26M448 322l-14 26" fill="none" stroke="#0c0d0f" stroke-width="7" stroke-linecap="round"></path><path d="M376 322h36v44h-36z" fill="#101114"></path><path d="M384 366h20v16h-20z" fill="#b9bec6"></path></a>
+<g style="pointer-events: none" font-weight="700" fill="#2b1710">
+<g transform="rotate(-1 168 32)"><path d="M106 20H230L226 27 230 34 226 41 230 46H106L110 39 106 32 110 26z" fill="#fff6dc"></path><text x="168" y="40" font-size="19" font-weight="900" text-anchor="middle">最近のこと</text></g>
+<g transform="rotate(-3 106 114)"><path d="M50 60H166V158L150 172H50z" fill="#ffd95e"></path><path d="M166 158H150V172z" fill="#d9ad35"></path><path d="M60 72H98V92H60z" fill="#d6453c"></path><text x="79" y="87.500" font-size="15" font-weight="900" fill="#fff" text-anchor="middle">いま</text><text x="60" y="112" font-size="15.500">ARグラスの</text><text x="60" y="132" font-size="15.500">動画を制作中</text><path d="M62 146H104V150C104 157 100 160 94 160S87 157 85 152H81C79 157 78 160 72 160S62 157 62 150z" fill="#16181d"></path><path d="M66 149H77C77 154 75 157 71 157S66 154 66 149zM89 149H100C100 154 98 157 94 157S89 154 89 149z" fill="#4aa9c9"></path></g>
+<g transform="rotate(2 236 82)"><path d="M180 54H292V112H180z" fill="#fffdf5"></path><text x="188" y="72" font-size="14" font-weight="900" fill="#c23a2e">12/21</text><text x="188" y="89" font-size="14">高校生に</text><text x="188" y="105" font-size="14">模擬授業</text><path d="M252 82H284Q287 82 287 86V96Q287 101 282 101H275L270 96H266L261 101H254Q249 101 249 96V86Q249 82 252 82z" fill="#e8ebf0" stroke="#5a6270" stroke-width="2.500"></path><path d="M256 82C258 72 278 72 280 82" fill="none" stroke="#5a6270" stroke-width="3"></path></g>
+<g transform="rotate(-2 236 144)"><path d="M180 118H292V174H180z" fill="#dcecf5"></path><text x="188" y="136" font-size="14" font-weight="900" fill="#c23a2e">12/18</text><text x="188" y="152" font-size="14">大学のPR</text><text x="188" y="168" font-size="14">動画に協力</text><path d="M260 140H278V156H260z" fill="#23458f"></path><path d="M278 146L288 140V156L278 150z" fill="#23458f"></path><circle cx="266" cy="136" r="4" fill="#23458f"></circle><circle cx="275" cy="136" r="4" fill="#23458f"></circle></g>
+<path d="M106 62Q146 80 181 55" fill="none" stroke="#c23a2e" stroke-width="2"></path>
+<g fill="#d6453c"><circle cx="106" cy="62" r="6"></circle><circle cx="181" cy="55" r="6"></circle><circle cx="284" cy="121" r="6"></circle></g><g fill="#ff9c8f"><circle cx="104" cy="60" r="2"></circle><circle cx="179" cy="53" r="2"></circle><circle cx="282" cy="119" r="2"></circle></g></g>
+<g id="dark" style="display: none"><g class="glow" style="pointer-events: none"><path d="M855 536V678" stroke="#ff3b24" stroke-width="20" opacity=".28"></path><path d="M855 536V678" stroke="#ff5a40" stroke-width="6"></path><circle cx="853" cy="515" r="13" fill="#9cecff" opacity=".35"></circle><circle cx="853" cy="515" r="5" fill="#c8f5ff"></circle></g></g>
+<g font-size="20" font-weight="900" fill="#2b1710">
+<g><path d="M20 314h166v36H20z" fill="#fff6dc"></path><text x="33" y="339">本と映画の感想</text><path d="M186 318h70v28h-70z" fill="#ffe27a"></path><text x="221" y="338" font-size="16" text-anchor="middle">準備中</text></g>
+<g transform="rotate(-3 394.0 280)"><a class="b b-likes" href="likes.html"><path class="bg" d="M322 262h144v36h-144z" fill="#fff6dc"></path><text x="335" y="287">好きなこと</text><path d="M449 274l6 6-6 6" fill="none" stroke="#d6453c" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"></path></a></g>
+<a class="b b-works scr" href="works.html"><rect x="490" y="228" width="226" height="50" fill="#000" opacity="0"></rect><text class="ln" x="500" y="262" font-size="30" fill="#fff">つくったもの</text><path class="ln2" d="M500 271H680" stroke="#fff" stroke-width="3"></path><path d="M692 246l6 6-6 6" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"></path></a>
+<g transform="rotate(7 1010 190)"><text x="936" y="152" font-size="30" fill="#fff">学び</text><path d="M1008 128h70v28h-70z" fill="#ffe27a"/><text x="1043" y="148" font-size="16" text-anchor="middle">準備中</text></g>
+<g><path d="M593 456H625L633 442L643 456H727Q735 456 735 464V484Q735 492 727 492H593Q585 492 585 484V464Q585 456 593 456z" fill="#ffffff"></path><text x="601" y="481">研究</text><path d="M653 460h70v28h-70z" fill="#ffe27a"></path><text x="688" y="480" font-size="16" text-anchor="middle">準備中</text></g>
+<a class="b b-about" href="about.html"><path class="bg" d="M368 486h124v36h-124z" fill="#fff6dc"></path><text x="381" y="511">自己紹介</text><path d="M475 498l6 6-6 6" fill="none" stroke="#d6453c" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"></path></a>
+<g class="pcm"><g transform="rotate(-4 794.0 608)"><g class="k-other"><path d="M742 590h84v36h-84z" fill="#fff6dc"></path><text x="755" y="615">その他</text><path d="M742 626h70v28h-70z" fill="#ffe27a"></path><text x="777" y="646" font-size="16" text-anchor="middle">準備中</text></g></g></g>
+</g>
+</svg>
+</div>
+<script>
+const SCENES = {
+  '朝': { wall: '#e9d6ab', on: 'おはようございます。', off: 'もう少し寝ます。', hour: 8 },
+  '昼': { wall: '#dcbc83', on: '', off: '昼寝中です。', hour: 13 },
+  '夕方': { wall: '#e3a870', on: 'おつかれさまです。', off: 'ちょっと休憩中。', hour: 18 },
+  '夜': { wall: '#cfaa6e', on: '夜ふかし中です。', off: 'まだ起きてます。', hour: 23 }
+};
+
+// 日本時間の時と分を返す
+function japanTime() {
+  const t = new Date(Date.now() + 9 * 60 * 60 * 1000);
+  return { hour: t.getUTCHours(), minute: t.getUTCMinutes() };
+}
+
+function sceneAt(hour) {
+  if (hour >= 5 && hour < 10) return '朝';
+  if (hour >= 10 && hour < 17) return '昼';
+  if (hour >= 17 && hour < 21) return '夕方';
+  return '夜';
+}
+
+const el = (id) => document.getElementById(id);
+let picked = null; // null は、まだ手で切り替えていない状態
+
+function draw() {
+  const { hour, minute } = japanTime();
+  const name = sceneAt(hour);
+  const scene = SCENES[name];
+  const lit = picked === null ? name !== '夜' : picked;
+  el('room').style.background = lit ? scene.wall : '#1d1e30';
+  document.body.style.background = lit ? scene.wall : '#1d1e30';
+  el('room').style.color = lit ? '#2b1710' : '#fff1cf';
+  el('word').textContent = lit ? scene.on : scene.off;
+  el('light').style.display = lit ? '' : 'none';
+  el('dark').style.display = lit ? 'none' : '';
+  el('dim').setAttribute('opacity', lit ? 0 : 0.58);
+  el('bulb').setAttribute('stroke', lit ? '#fffbe6' : '#5b554d');
+  el('hour').setAttribute('transform', `rotate(${(hour % 12) * 30 + minute / 2} 615 50)`);
+  el('minute').setAttribute('transform', `rotate(${minute * 6} 615 50)`);
+  el('lamp').textContent = lit ? '明かりを消す' : '明かりをつける';
+  return lit;
+}
+
+el('lamp').addEventListener('click', () => {
+  picked = !draw();
+  draw();
+});
+draw();
+setInterval(draw, 15000);
+</script>
+</body>
+</html>
